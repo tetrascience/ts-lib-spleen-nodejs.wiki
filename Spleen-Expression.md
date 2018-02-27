@@ -1,6 +1,18 @@
 A `spleen` filter expression is a string that can be used as input from
 external sources, such as in URL query strings.
 
+__Contents__
+  * [clause](#clause-the-smallest-spleen-expression)
+    + [subject](#subject)
+    + [verb & object](verb-object)
+      - [compare verb](compare-verb)
+      - [range verb](range-verb)
+      - [array verb](array-verb)
+      - [search verb](search-verb)
+  * [join clauses with conjunctives]()
+  * [group clauses with parentheses]()
+  * [using spleen expression in URL]()
+
 ## `clause`: the smallest spleen expression
 `clause` is a statement that describes a filter condition. Each statement
 follows a `subject verb object` form, like this, `/foo/bar eq "baz"`.
@@ -10,7 +22,7 @@ follows a `subject verb object` form, like this, `/foo/bar eq "baz"`.
 a field on the data you are filtering. For example, `/foo/bar` means
 subfield `bar` of field `foo` of the object.
 
-### `verb`
+### `verb` & `object`
 This is the operator you are using to perform the comparison.
 
 #### compare `verb`
