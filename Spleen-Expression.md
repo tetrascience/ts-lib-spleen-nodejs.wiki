@@ -1,5 +1,3 @@
-# Spleen Expressions
-
 A `spleen` filter expression is a string that can be used as input from
 external sources, such as in URL query strings.
 
