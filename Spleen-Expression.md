@@ -4,14 +4,14 @@ external sources, such as in URL query strings.
 __Contents__
   * [clause](#clause-the-smallest-spleen-expression)
     + [subject](#subject)
-    + [verb & object](verb-object)
+    + [verb & object](verb--object)
       - [compare verb](compare-verb)
       - [range verb](range-verb)
       - [array verb](array-verb)
       - [search verb](search-verb)
-  * [join clauses with conjunctives]()
-  * [group clauses with parentheses]()
-  * [using spleen expression in URL]()
+  * [join clauses with conjunctives](#join-clauses-with-conjunctives)
+  * [group clauses with parentheses](#group-clauses-with-parentheses)
+  * [using spleen expression in URL](#using-spleen-expression-in-url)
 
 ## `clause`: the smallest spleen expression
 `clause` is a statement that describes a filter condition. Each statement
